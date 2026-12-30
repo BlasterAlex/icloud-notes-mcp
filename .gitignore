@@ -1,0 +1,13 @@
+.venv/
+chrome-profile/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.coverage
+.cursor/
+.claude/
+.env
+.env.*
